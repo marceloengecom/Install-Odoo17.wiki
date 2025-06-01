@@ -437,7 +437,4 @@ sudo journalctl -u odoo17
 
 OAbra o seu navegador web e digite o seu endereço e respectiva porta do Odoo: 'http://<SeuDominio_ou_EndereçoIP>:8069'
 
-Assumindo que a instalação foi um sucesso, uma tela similar a mostrada abaixo deve surgir e você poderá configurar o seu banco de dados
-
-
-![Getting Started](imagens/PrimeiroAcesso-Odoo.jpg)
+Assumindo que a instalação foi um sucesso, surgirá uma tela e você poderá configurar o seu banco de dados.
